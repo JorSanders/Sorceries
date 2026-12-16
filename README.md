@@ -14,10 +14,10 @@ Live at **https://sorceries.jor.dev/**
 ## Run locally
 
 ```sh
-python3 -m http.server 8000
+npm run dev
 ```
 
-Then open http://localhost:8000.
+Then open http://localhost:6707.
 
 ## Files
 

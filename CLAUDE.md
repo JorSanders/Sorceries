@@ -21,6 +21,7 @@
 
 - Frameworkless and buildless: plain HTML, CSS and JavaScript ES modules. No bundler, transpiler, preprocessor, framework or TypeScript. The repository is what GitHub Pages serves, from `main`, root folder.
 - Dev scripts with devDependencies are fine for generating data or assets. Commit their output. The site must work without running them.
+- Every site runs locally with `npm run dev`, a `package.json` script that serves it on the project's own port. Ports count up from 6700: a new project takes the next number after the highest one in the port list in the conventions README. The port is only for local, GitHub Pages serves everything on 443.
 - Runtime libraries are vendored in `vendor/` with their license. No npm runtime dependencies, no CDN script tags. Fonts are self hosted in `fonts/`.
 - Relative `./` paths everywhere except canonical, Open Graph and sitemap URLs.
 - Styling comes from the jor.dev brand: `tokens.css`, `base.css`, Montserrat for text, Space Mono for code and the logo, light and dark mode following the system. Content specific colors may stay.
@@ -36,3 +37,4 @@
 - Single `index.html` with inline style and script. Split them out once either passes about 200 lines.
 - The rankings are my opinion. They only change when I say so, never because a source ranks them differently.
 - The four tier colors are content and stay as fills with readable label text. Everything else is the brand: light and dark mode from the tokens.
+- Runs locally on port 6707 with `npm run dev`.
